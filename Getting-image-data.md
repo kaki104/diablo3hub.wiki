@@ -1,6 +1,6 @@
 ### 캐릭터 배경 이미지
 * ex) 한국 마법사 남자 
-http://kr.battle.net/d3/static/images/profile/hero/paperdoll/wizard-male.jpg
+ * http://kr.battle.net/d3/static/images/profile/hero/paperdoll/wizard-male.jpg
 * ex) 유럽 데몬헌터 여자 
 http://eu.battle.net/d3/static/images/profile/hero/paperdoll/demon-hunter-female.jpg
 
@@ -16,6 +16,6 @@ skills <size> |	21, 42, 64 | 스킬
 icon | "icon" : "wizard_electrocute" |
 
 * ex) 스킬 감전 
-__http://media.blizzard.com/d3/icons/skills/32/wizard_electrocute.png__
+http://media.blizzard.com/d3/icons/skills/32/wizard_electrocute.png
 * ex) 스킬 패시브 마비 
-__http://media.blizzard.com/d3/icons/skills/64/wizard_passive_paralysis.png__
+http://media.blizzard.com/d3/icons/skills/64/wizard_passive_paralysis.png
