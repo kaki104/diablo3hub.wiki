@@ -1,6 +1,6 @@
 ### 캐릭터 배경 이미지
 * ex) 한국 마법사 남자 
- * http://kr.battle.net/d3/static/images/profile/hero/paperdoll/wizard-male.jpg
+http://kr.battle.net/d3/static/images/profile/hero/paperdoll/wizard-male.jpg
 * ex) 유럽 데몬헌터 여자 
 http://eu.battle.net/d3/static/images/profile/hero/paperdoll/demon-hunter-female.jpg
 
