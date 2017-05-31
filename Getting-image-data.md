@@ -17,4 +17,5 @@ icon | "icon" : "wizard_electrocute" |
 
 * ex) 스킬 감전 
 http://media.blizzard.com/d3/icons/skills/32/wizard_electrocute.png
-* ex) 스킬 패시브 마비 http://media.blizzard.com/d3/icons/skills/64/wizard_passive_paralysis.png
+* ex) 스킬 패시브 마비 
+- http://media.blizzard.com/d3/icons/skills/64/wizard_passive_paralysis.png
